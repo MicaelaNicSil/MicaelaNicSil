@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 170" width="900" height="170" role="img" aria-label="Languages in my public repos"><style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.b{animation:g 4s ease-in-out infinite}@keyframes g{from{transform:translateX(-120px)}60%,to{transform:translateX(900px)}}
+@media (prefers-reduced-motion:reduce){.b{animation:none}}</style>
+<rect x="1.5" y="1.5" width="897" height="167" rx="14" fill="#1e1830" stroke="#5d4a7d" stroke-width="3"/>
+<text x="28" y="42" font-size="17" font-weight="700" fill="#f56692">LANGUAGES IN MY PUBLIC REPOS</text>
+<clipPath id="c"><rect x="28" y="62" width="844" height="26" rx="8"/></clipPath><g clip-path="url(#c)"><rect x="28" y="62" width="844" height="26" fill="#2a2142"/>
+<rect x="28.0" y="62" width="281.1" height="26" fill="#FFD857"/>
+<rect x="312.1" y="62" width="204.4" height="26" fill="#FF7A50"/>
+<rect x="519.6" y="62" width="166.5" height="26" fill="#B58CF0"/>
+<rect x="689.0" y="62" width="151.3" height="26" fill="#7fe0d0"/>
+<rect x="843.3" y="62" width="25.7" height="26" fill="#f56692"/>
+<rect class="b" x="0" y="62" width="70" height="26" fill="#fff" opacity=".35"/></g>
+<rect x="28" y="116" width="14" height="14" rx="3" fill="#FFD857"/><text x="50" y="129" font-size="16" font-weight="700" fill="#fbeee0">Python</text><text x="50" y="150" font-size="14" fill="#b9b3cc">33.7%</text>
+<rect x="200" y="116" width="14" height="14" rx="3" fill="#FF7A50"/><text x="222" y="129" font-size="16" font-weight="700" fill="#fbeee0">HTML</text><text x="222" y="150" font-size="14" fill="#b9b3cc">24.6%</text>
+<rect x="372" y="116" width="14" height="14" rx="3" fill="#B58CF0"/><text x="394" y="129" font-size="16" font-weight="700" fill="#fbeee0">CSS</text><text x="394" y="150" font-size="14" fill="#b9b3cc">20.1%</text>
+<rect x="544" y="116" width="14" height="14" rx="3" fill="#7fe0d0"/><text x="566" y="129" font-size="16" font-weight="700" fill="#fbeee0">JavaScript</text><text x="566" y="150" font-size="14" fill="#b9b3cc">18.3%</text>
+<rect x="716" y="116" width="14" height="14" rx="3" fill="#f56692"/><text x="738" y="129" font-size="16" font-weight="700" fill="#fbeee0">Pug</text><text x="738" y="150" font-size="14" fill="#b9b3cc">3.4%</text>
+</svg>

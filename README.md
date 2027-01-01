@@ -31,7 +31,7 @@ I'm a full-stack developer from Argentina 🇦🇷. I build web apps with **Reac
 | 🐦 | [**Twitter Clone**](https://github.com/MicaelaNicSil/Twitter-Clone) | Social app with accounts, sessions and posts | Node.js, Express, MongoDB, Pug |
 | 🛍️ | [**E-commerce API**](https://github.com/MicaelaNicSil/DJango-API-Ecommerce) | REST API for products, brands and nested categories | Django REST Framework, pytest |
 | 💬 | [**Chat App**](https://github.com/MicaelaNicSil/Chat-App-Socket.io) | Real-time chat rooms | Socket.IO, Express |
-| 🏓 | [**Pong**](https://github.com/MicaelaNicSil/P8_Pong-game) | The arcade classic, for two players | Python, Turtle |
+| 👗 | **Clothes Store** | Online fashion store with trending products, deals and category pages | React, React Router, Tailwind CSS, Vite |
 
 <img src="./assets/cat-divider.gif" width="100%" alt="" />
 
@@ -39,8 +39,7 @@ I'm a full-stack developer from Argentina 🇦🇷. I build web apps with **Reac
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=MicaelaNicSil&show_icons=true&include_all_commits=true&bg_color=1e1830&title_color=f56692&icon_color=7fe0d0&text_color=fbeee0&border_color=5d4a7d&border_radius=14" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=MicaelaNicSil&layout=compact&langs_count=6&bg_color=1e1830&title_color=f56692&text_color=fbeee0&border_color=5d4a7d&border_radius=14" alt="Most used languages" />
+<img src="./assets/languages.svg" width="100%" alt="Languages in my public repos: Python 33.7%, HTML 24.6%, CSS 20.1%, JavaScript 18.3%, Pug 3.4%" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MicaelaNicSil/MicaelaNicSil/output/github-snake-dark.svg" />
