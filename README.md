@@ -14,7 +14,7 @@
 
 I'm a full-stack developer from Argentina 🇦🇷. I build web apps with **React**, **Node.js**, **Python**, **PHP** and **SQL**.
 
-- 🔍 **QA-minded.** I worked in Quality Engineering at Accenture, so I think about how things break before they do.
+- 🔐 **Security-minded.** I worked as a Security Analyst at Accenture, so I think about how things can break before they do.
 - 🎨 **Visual arts background.** I care about animation, layout and interfaces that make sense at first glance.
 - 💬 **Spanish and English.** Write to me in either one.
 
@@ -31,7 +31,7 @@ I'm a full-stack developer from Argentina 🇦🇷. I build web apps with **Reac
 | 🐦 | [**Twitter Clone**](https://github.com/MicaelaNicSil/Twitter-Clone) | Social app with accounts, sessions and posts | Node.js, Express, MongoDB, Pug |
 | 🛍️ | [**E-commerce API**](https://github.com/MicaelaNicSil/DJango-API-Ecommerce) | REST API for products, brands and nested categories | Django REST Framework, pytest |
 | 💬 | [**Chat App**](https://github.com/MicaelaNicSil/Chat-App-Socket.io) | Real-time chat rooms | Socket.IO, Express |
-| 👗 | **Clothes Store** | Online fashion store with trending products, deals and category pages | React, React Router, Tailwind CSS, Vite |
+| 👗 | [**Clothes Store**](https://github.com/MicaelaNicSil/02_Clothes-Store-REST) | Online fashion store with trending products, deals and category pages | React, React Router, Tailwind CSS, Vite |
 
 <img src="./assets/cat-divider.gif" width="100%" alt="" />
 
@@ -39,7 +39,9 @@ I'm a full-stack developer from Argentina 🇦🇷. I build web apps with **Reac
 
 <div align="center">
 
-<img src="./assets/languages.svg" width="100%" alt="Languages in my public repos: Python 33.7%, HTML 24.6%, CSS 20.1%, JavaScript 18.3%, Pug 3.4%" />
+<img src="./assets/stats.svg" width="100%" alt="GitHub stats: 17 original public repos, 64 commits, 5 languages, joined in 2022" />
+
+<img src="./assets/languages.svg" width="100%" alt="Languages in my public repos: Python 30.3%, JavaScript 22.7%, HTML 22.2%, CSS 21.7%, Pug 3.0%" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MicaelaNicSil/MicaelaNicSil/output/github-snake-dark.svg" />
